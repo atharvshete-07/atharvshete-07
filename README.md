@@ -519,7 +519,7 @@ failures and exploring repair suggestions.
 
 <br/>
 
-<table width="100%" bgcolor="#287BFF" cellpadding="2" cellspacing="0">
+<table width="100%" bgcolor="#287BFF" cellpadding="1" cellspacing="0">
 <tr>
 <td>
 
