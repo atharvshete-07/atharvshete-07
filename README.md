@@ -34,12 +34,11 @@
 
 
 ---
-<div align="left">
-  <h2>❯ 01<span> //</span> DEVELOPER.IDENTITY</h2>
-  <code>INITIALIZING PROFILE...</code>
-  <br/>
+## `01 / THE DEVELOPER
   <img src="https://capsule-render.vercel.app/api?type=rect&color=00E5FF&height=2" width="100%"/>
-</div>
+
+
+    
 
 
 <table>
