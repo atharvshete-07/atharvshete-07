@@ -33,7 +33,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
-<br>
 
 
 ## `01 / THE DEVELOPER`
@@ -83,7 +82,9 @@ Build useful things. Learn continuously.
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2200&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=%24+initializing+developer+environment...;%24+loading+skills+and+technologies...;%24+building+the+next+generation...;%24+system+status%3A+LEARNING+%7C+BUILDING+%7C+IMPROVING" alt="Terminal commands animation"/>
 
 </div>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 
 ## `03 / TECHNOLOGY MATRIX`
 
@@ -106,7 +107,9 @@ Build useful things. Learn continuously.
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws&theme=dark" alt="Developer tools"/>
 
 </div>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 ## `04 / PROJECT HANGAR`
 
 <table>
@@ -175,7 +178,9 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 </a>
 
 </div>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 ## `05 / GITHUB TELEMETRY`
 
 <div align="center">
@@ -196,7 +201,9 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 
 </div>
 
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 ## `06 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
@@ -212,7 +219,9 @@ alt="Atharv GitHub Activity Graph"
 </a>
 
 </div>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 ## `07 / CONTRIBUTION ANIMATION`
 
 <div align="center">
@@ -224,7 +233,9 @@ alt="Atharv GitHub Activity Graph"
 </picture>
 
 </div>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 ## `08 / CURRENT FOCUS`
 
 <table>
@@ -297,3 +308,6 @@ Practical projects and continuous learning.
 
 </div>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
