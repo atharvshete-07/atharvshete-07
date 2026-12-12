@@ -59,33 +59,19 @@ Build useful things. Learn continuously.
 </tr>
 </table>
 
-## `02 / TERMINAL SESSION`
 
-```bash
-(atharv@developer)-[~/workspace]
+## `02 / SYSTEM INTERFACE`
 
-$ whoami
+<div align="center">
 
-Atharv Shete
-Aspiring Software Developer
+<img src="assets/atharv-terminal.svg" width="100%" alt="ATHARV.SYS Premium Developer Terminal"/>
 
-$ interests --list
+<br/>
 
-[+] Full-stack web development
-[+] Artificial Intelligence
-[+] Machine Learning
-[+] Problem solving
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2200&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=%24+initializing+developer+environment...;%24+loading+skills+and+technologies...;%24+building+the+next+generation...;%24+system+status%3A+LEARNING+%7C+BUILDING+%7C+IMPROVING" alt="Terminal commands animation"/>
 
-$ build --future
+</div>
 
-Learning.
-Building.
-Improving.
-
-$ mission
-
-Build useful things. Learn continuously.
-```
 
 ## `03 / TECHNOLOGY MATRIX`
 
