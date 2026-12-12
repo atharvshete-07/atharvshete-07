@@ -32,7 +32,7 @@
 
 <br/><br/>
 
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=1000&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" width="100%"/>
 ---
 ## `01 / THE DEVELOPER`
 
