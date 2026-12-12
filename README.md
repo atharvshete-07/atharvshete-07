@@ -35,10 +35,6 @@
 
 ---
 ## '01 / THE DEVELOPER'
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=00E5FF&height=2" width="100%"/>
-
-
-    
 
 
 <table>
@@ -71,7 +67,6 @@ Build useful things. Learn continuously.
 </tr>
 </table>
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=00E5FF&height=2" width="100%"/>
 ## `02 / SYSTEM INTERFACE`
 
 <div align="center">
