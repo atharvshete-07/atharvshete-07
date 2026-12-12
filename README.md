@@ -35,7 +35,7 @@
 
 ---
 
-## `01 / THE DEVELOPER`
+
 
 <table>
 <tr>
