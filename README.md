@@ -26,15 +26,12 @@
 
 <br/><br/>
 
-
+<img src="https://komarev.com/ghpvc/?username=atharvshete-07&label=PROFILE%20VISITORS&color=00B8D9&style=for-the-badge" />
 
 </div>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=atharvshete-07&label=PROFILE%20VIEWS&color=00A6C7&style=flat-square" alt="Profile views"/>
-
-</div>
 
 ---
 
