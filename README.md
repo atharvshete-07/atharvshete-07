@@ -1,4 +1,4 @@
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=1000&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" width="100%"/>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050B16,45:063B63,100:00CFFF&text=ATHARV.SYS&fontSize=65&fontColor=EAFBFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20EXPLORER&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="ATHARV.SYS"/>
