@@ -35,7 +35,6 @@
 
 
 
----
 ## `01 / THE DEVELOPER`
 
 <div align="center">
