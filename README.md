@@ -1,14 +1,27 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020617,45:0B1730,100:075985&text=ATHARV.SYS&fontSize=66&fontColor=E0F2FE&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20EXPLORER&descSize=16&descColor=67E8F9&descAlignY=59&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=67E8F9&center=true&vCenter=true&width=720&lines=%3E+Initializing+Atharv's+workspace...;%3E+Building+modern+web+experiences;%3E+Exploring+AI-powered+solutions;%3E+Learning.+Building.+Improving." alt="Animated developer introduction" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050B16,45:063B63,100:00CFFF&text=ATHARV.SYS&fontSize=65&fontColor=EAFBFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20EXPLORER&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="ATHARV.SYS"/>
 
 <br/>
 
-<a href="https://github.com/atharvshete-07"><img src="https://img.shields.io/badge/GITHUB-ATHARV%20SHETE-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/atharv-shete-30575432a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn"/></a>
-<a href="mailto:atharvshete1216@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0B1220?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Atharv+Shete.;Building+modern+web+applications.;Exploring+AI-powered+solutions.;Learning.+Building.+Improving." alt="Typing introduction"/>
+
+<br/><br/>
+
+<a href="https://github.com/atharvshete-07">
+<img src="https://img.shields.io/badge/GITHUB-ATHARV%20SHETE-07111F?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+</a>
+<a href="https://www.linkedin.com/in/atharv-shete-30575432a/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-07111F?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+</a>
+<a href="mailto:atharvshete1216@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-07111F?style=for-the-badge&logo=gmail&logoColor=00E5FF"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=atharvshete-07&label=PROFILE%20VIEWS&color=00A6C7&style=flat-square" alt="Profile views"/>
 
 </div>
 
@@ -22,16 +35,25 @@
 
 ### Hey, I'm Atharv.
 
-An aspiring Software Developer from Pune, Maharashtra, interested in building modern web applications and exploring AI-powered solutions.
+An aspiring Software Developer from **Pune, Maharashtra**, interested in building modern web applications and exploring AI-powered solutions.
 
 I enjoy turning ideas into practical projects, learning new technologies and improving through hands-on development.
 
-**Current direction:** Full-stack development · AI/ML · Software engineering
+**CURRENT DIRECTION**
+
+- Full-stack development
+- Artificial Intelligence
+- Machine Learning
+- Software engineering
+
+**MY MISSION**
+
+Build useful things. Learn continuously.
 
 </td>
-<td width="42%" valign="middle">
+<td width="42%" align="center" valign="middle">
 
-<img src="./assets/hero.svg" width="100%" alt="ATHARV.SYS custom 3D terminal and geometric artwork"/>
+<img src="assets/atharv-terminal.svg" width="100%" alt="Atharv developer terminal"/>
 
 </td>
 </tr>
@@ -40,19 +62,28 @@ I enjoy turning ideas into practical projects, learning new technologies and imp
 ## `02 / TERMINAL SESSION`
 
 ```bash
-┌──(atharv㉿developer)-[~/workspace]
-└─$ whoami
+(atharv@developer)-[~/workspace]
+
+$ whoami
 
 Atharv Shete
 Aspiring Software Developer
 
-└─$ interests --list
+$ interests --list
+
 [+] Full-stack web development
 [+] Artificial Intelligence
 [+] Machine Learning
 [+] Problem solving
 
-└─$ mission
+$ build --future
+
+Learning.
+Building.
+Improving.
+
+$ mission
+
 Build useful things. Learn continuously.
 ```
 
@@ -60,21 +91,21 @@ Build useful things. Learn continuously.
 
 <div align="center">
 
-**LANGUAGES**
+### LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" alt="Programming languages"/>
 
-**FRONTEND**
+### FRONTEND
 
 <img src="https://skillicons.dev/icons?i=react,angular,vite,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
 
-**BACKEND & DATA**
+### BACKEND & DATABASE
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend and database technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend technologies"/>
 
-**TOOLS & AI/ML**
+### TOOLS & PLATFORMS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws,sklearn&theme=dark" alt="Tools and machine learning"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws&theme=dark" alt="Developer tools"/>
 
 </div>
 
@@ -86,9 +117,13 @@ Build useful things. Learn continuously.
 
 ### 01 — Book CRUD Application
 
-A full-stack book management application built around creating, viewing, updating and deleting book records.
+A full-stack book management application for creating, viewing, updating and deleting book records.
+
+**Technologies**
 
 `React` `Node.js` `Express` `MongoDB`
+
+[Explore repositories](https://github.com/atharvshete-07?tab=repositories)
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +132,11 @@ A full-stack book management application built around creating, viewing, updatin
 
 An AI-oriented interview preparation application exploring interview questions, feedback and skill-gap workflows.
 
-`React` `AI integration`
+**Technologies**
+
+`React` `AI Integration`
+
+[Explore repositories](https://github.com/atharvshete-07?tab=repositories)
 
 </td>
 </tr>
@@ -108,20 +147,24 @@ An AI-oriented interview preparation application exploring interview questions, 
 
 A planned machine-learning project based on the UCI Indian Liver Patient Dataset.
 
+**Technologies**
+
 `Python` `Scikit-learn`
 
-**Status:** Not implemented yet.
+<sub>STATUS: NOT IMPLEMENTED YET</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 04 — CI/CD Failure Repair Agent
+### 04 — AI-Powered CI/CD Failure Repair Agent
 
 A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repair suggestions.
 
+**Concept**
+
 `AI` `DevOps` `GitHub Actions`
 
-**Status:** Concept; not implemented yet.
+<sub>STATUS: CONCEPT — NOT IMPLEMENTED YET</sub>
 
 </td>
 </tr>
@@ -129,7 +172,9 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 
 <div align="center">
 
-<a href="https://github.com/atharvshete-07?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-075985?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
+<a href="https://github.com/atharvshete-07?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-00B8D9?style=for-the-badge&logo=github&logoColor=07111F"/>
+</a>
 
 </div>
 
@@ -137,48 +182,97 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atharvshete-07&show_icons=true&hide_border=true&bg_color=020617&title_color=67E8F9&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvshete-07&layout=compact&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=CBD5E1" alt="Top languages"/>
+<a href="https://github.com/atharvshete-07">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=atharvshete-07&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=07111F&title_color=00E5FF&text_color=DCEAF5&icon_color=00B8D9" alt="GitHub statistics"/>
+</a>
+
+<a href="https://github.com/atharvshete-07">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvshete-07&layout=compact&langs_count=8&hide_border=true&bg_color=07111F&title_color=00E5FF&text_color=DCEAF5" alt="Most used languages"/>
+</a>
 
 <br/><br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=atharvshete-07&hide_border=true&background=020617&ring=38BDF8&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=atharvshete-07&bg_color=020617&color=67E8F9&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE" alt="GitHub activity graph"/>
+<a href="https://github.com/atharvshete-07">
+<img width="70%" src="https://streak-stats.demolab.com?user=atharvshete-07&theme=transparent&hide_border=true&background=07111F&ring=00E5FF&fire=00B8D9&currStreakLabel=00E5FF&sideLabels=DCEAF5&dates=91A8BC&currStreakNum=EAFBFF&sideNums=EAFBFF" alt="GitHub streak statistics"/>
+</a>
 
 </div>
 
-## `06 / CONTRIBUTION ANIMATION`
+## `06 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/atharvshete-07/atharvshete-07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=atharvshete-07&bg_color=07111F&color=DCEAF5&line=00B8D9&point=00E5FF&area=true&area_color=063B63&hide_border=true&custom_title=ATHARV.SYS%20CONTRIBUTION%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
-## `07 / CURRENT FOCUS`
+## `07 / CONTRIBUTION ANIMATION`
 
-| Track | Focus |
-|---|---|
-| Development | Full-stack web applications |
-| AI | Machine learning and AI-powered applications |
-| Engineering | Clean code and problem solving |
-| Growth | Practical projects and continuous learning |
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atharvshete-07/atharvshete-07/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/atharvshete-07/atharvshete-07/output/github-snake.svg"/>
+<img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/atharvshete-07/atharvshete-07/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+## `08 / CURRENT FOCUS`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / DEVELOPMENT
+
+Full-stack web applications and modern frontend development.
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / AI & ML
+
+Machine learning concepts and AI-powered applications.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / ENGINEERING
+
+Clean code, debugging and problem solving.
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / GROWTH
+
+Practical projects and continuous learning.
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+## LET'S BUILD SOMETHING MEANINGFUL.
 
-<a href="mailto:atharvshete1216@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-0B1220?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Contact"/></a>
+<a href="mailto:atharvshete1216@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT%20ME-00B8D9?style=for-the-badge&logo=gmail&logoColor=07111F"/>
+</a>
 
 <br/><br/>
 
-<sub>DESIGNED & ENGINEERED BY ATHARV SHETE · KEEP BUILDING.</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:063B63,50:00B8D9,100:00E5FF" width="100%" alt="Cyan divider"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:075985,55:0B1730,100:020617" width="100%" />
+**DESIGNED & ENGINEERED BY ATHARV SHETE**
+
+<sub>ATHARV.SYS / DEVELOPER ENVIRONMENT</sub>
+
+<sub>KEEP BUILDING. KEEP LEARNING.</sub>
 
 </div>
