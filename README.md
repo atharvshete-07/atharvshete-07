@@ -9,15 +9,26 @@
 
 <br/><br/>
 
+
+<div align="center">
+
 <a href="https://github.com/atharvshete-07">
-<img src="https://img.shields.io/badge/GITHUB-ATHARV%20SHETE-07111F?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+  <img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0B1220" />
 </a>
+&nbsp;
 <a href="https://www.linkedin.com/in/atharv-shete-30575432a/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-07111F?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=00A9FF&labelColor=0B1220" />
 </a>
+&nbsp;
 <a href="mailto:atharvshete1216@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-07111F?style=for-the-badge&logo=gmail&logoColor=00E5FF"/>
+  <img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=FF5B70&labelColor=0B1220" />
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=atharvshete-07&label=PROFILE%20VISITORS&color=00B8D9&style=for-the-badge" />
+
+</div>
 
 <br/><br/>
 
