@@ -34,7 +34,7 @@
 
 
 ---
-## '01 / THE DEVELOPER'
+## `01 / THE DEVELOPER`
 
 
 <table>
