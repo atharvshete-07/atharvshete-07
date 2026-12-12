@@ -198,11 +198,20 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 
 </div>
 
+
 ## `06 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=atharvshete-07&bg_color=07111F&color=DCEAF5&line=00B8D9&point=00E5FF&area=true&area_color=063B63&hide_border=true&custom_title=ATHARV.SYS%20CONTRIBUTION%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
+<a href="https://github.com/atharvshete-07">
+
+<img
+src="https://gitshine.com/graph?username=atharvshete-07&bg_color=07111F&color=DCEAF5&line=00B8D9&point=00E5FF&area=true&area_color=063B63&hide_border=true&custom_title=ATHARV.SYS%20CONTRIBUTION%20ACTIVITY"
+width="100%"
+alt="Atharv GitHub Activity Graph"
+/>
+
+</a>
 
 </div>
 
