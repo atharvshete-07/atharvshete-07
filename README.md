@@ -110,6 +110,7 @@ Build useful things. Learn continuously.
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
+
 ## `04 / PROJECT HANGAR`
 
 <table>
@@ -181,6 +182,7 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
+
 ## `05 / GITHUB TELEMETRY`
 
 <div align="center">
@@ -204,6 +206,7 @@ A proposed AI-assisted workflow for analyzing CI/CD failures and exploring repai
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
+
 ## `06 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
@@ -222,6 +225,7 @@ alt="Atharv GitHub Activity Graph"
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
+
 ## `07 / CONTRIBUTION ANIMATION`
 
 <div align="center">
@@ -236,6 +240,7 @@ alt="Atharv GitHub Activity Graph"
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
 </div>
+
 ## `08 / CURRENT FOCUS`
 
 <table>
