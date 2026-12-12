@@ -32,13 +32,13 @@
 
 <br/><br/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
-</div>
+
 ---
 ## `01 / THE DEVELOPER`
 
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:287BFF,50:8A2BE2,75:287BFF,100:00E5FF&height=4&section=header" width="100%"/>
+</div>
 <table>
 <tr>
 <td width="58%" valign="middle">
