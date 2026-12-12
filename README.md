@@ -266,22 +266,36 @@ Practical projects and continuous learning.
 
 ---
 
+
 <div align="center">
 
-## LET'S BUILD SOMETHING MEANINGFUL.
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B16,45:063B63,100:00CFFF&height=180&section=footer&text=KEEP%20BUILDING.&fontSize=38&fontColor=EAFBFF&fontAlignY=65&animation=fadeIn" width="100%" alt="Keep Building footer"/>
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+<a href="https://github.com/atharvshete-07">
+<img src="https://img.shields.io/badge/GITHUB-ATHARV%20SHETE-07111F?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+</a>
+
+<a href="https://www.linkedin.com/in/atharv-shete-30575432a/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-07111F?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+</a>
 
 <a href="mailto:atharvshete1216@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT%20ME-00B8D9?style=for-the-badge&logo=gmail&logoColor=07111F"/>
+<img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-07111F?style=for-the-badge&logo=gmail&logoColor=00E5FF"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:063B63,50:00B8D9,100:00E5FF" width="100%" alt="Cyan divider"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=LEARN.+BUILD.+IMPROVE.;CODE+TODAY.+CREATE+TOMORROW." alt="Developer motto"/>
 
-**DESIGNED & ENGINEERED BY ATHARV SHETE**
+<br/>
+
+<sub>© 2026 ATHARV SHETE · DESIGNED & ENGINEERED WITH PASSION</sub>
 
 <sub>ATHARV.SYS / DEVELOPER ENVIRONMENT</sub>
 
-<sub>KEEP BUILDING. KEEP LEARNING.</sub>
-
 </div>
+
