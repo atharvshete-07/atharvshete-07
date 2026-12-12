@@ -35,10 +35,10 @@
 
 ---
 <div align="left">
-  <img src="https://img.shields.io/badge/01-CORE_IDENTITY-00E5FF?style=for-the-badge&labelColor=080D18"/>
-  <h1>THE DEVELOPER<span>_</span></h1>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:123B59,100:00E5FF&height=2" width="100%"/>
-  <sub>◈ OPERATOR PROFILE &nbsp; // &nbsp; ATHARV.SYS</sub>
+  <h2>❯ 01<span> //</span> DEVELOPER.IDENTITY</h2>
+  <code>INITIALIZING PROFILE...</code>
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00E5FF&height=2" width="100%"/>
 </div>
 
 
