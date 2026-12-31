@@ -7,7 +7,7 @@
 
 <img src="assets/about.svg" width="100%" alt="About me"/>
 
-I'm an aspiring software developer from **Pune, Maharashtra**. I like building modern web applications, exploring AI-powered solutions and turning ideas into practical projects.
+I'm an aspiring software developer from **Pune, Maharashtra**. I like building modern web applications, Data Science, exploring AI-powered solutions and turning ideas into practical projects.
 
 <img src="assets/terminal.svg" width="100%" alt="Developer terminal"/>
 
